@@ -1,0 +1,19 @@
+# Сборка (build_exe.bat): PyInstaller и готовый exe
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Временные файлы Windows, Office, Mathcad
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
